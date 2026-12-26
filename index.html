@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Whale of the Aurora · 星鲸巡游</title>
+<meta name="description" content="Ride a luminous sky whale above a sea of clouds under animated aurora curtains. Steer through eight constellation gates each night with a flock of a thousand glowing birds — centre the rings for Perfect, dodge storm pillars, light the constellation. 星鲸巡游：骑乘发光的星鲸穿行极光与云海，每夜穿越八道星座星门，避开风暴柱，点亮星座。">
+<link rel="canonical" href="https://collections.byteonchain.com/aurora-whale/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="My Leasure Collections">
+<meta property="og:title" content="Whale of the Aurora · 星鲸巡游"><meta property="og:description" content="Ride a sky whale through six northern lights palettes and weave constellations with a thousand birds.">
+<meta property="og:url" content="https://collections.byteonchain.com/aurora-whale/"><meta property="og:image" content="https://collections.byteonchain.com/aurora-whale/og.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Whale of the Aurora · 星鲸巡游">
+<meta name="twitter:description" content="A luminous sky whale, a thousand glowing birds, eight constellation gates a night.">
+<meta name="twitter:image" content="https://collections.byteonchain.com/aurora-whale/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080e29'/%3E%3Cpath d='M8 40c10-12 30-16 42-8-4 10-18 16-30 13-6-1-10-3-12-5z' fill='%2335d5e8'/%3E%3Cpath d='M10 38L4 30l9 3M50 32l7-5-2 9' fill='%2335d5e8'/%3E%3Ccircle cx='44' cy='36' r='2' fill='%23080e29'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080e29;color:#fff;font:14px Arial,sans-serif;overflow:hidden;touch-action:none;user-select:none}canvas{display:block}
+#veil,section{position:fixed;inset:0;pointer-events:none}
+#veil{background:radial-gradient(ellipse,#0000 45%,#05072485),var(--tint,#1000930a)}
+#intro{background:linear-gradient(115deg,#050c325c,transparent 58%)}
+header{position:absolute;left:7%;top:10%;text-shadow:0 3px 24px #020629}
+h1,h2{font:normal min(7.5vw,11vh)/.94 Georgia,serif;letter-spacing:-.05em;margin:16px 0}
+i{font-size:.63em;font-weight:normal}small{display:block;font:12px sans-serif;letter-spacing:.23em;opacity:.81;margin-top:8px}
+.gold{font:13px Georgia,serif;color:#ffe7a7;letter-spacing:.48em}
+footer{position:absolute;bottom:6%;width:100%;text-align:center;text-shadow:0 1px 5px #000}
+strong{font:normal 21px Georgia,serif;letter-spacing:.04em}
+footer strong:before,footer strong:after{content:'✦';color:#ffe49e;margin:0 18px;font-size:13px}
+nav{position:fixed;right:3%;top:4%;display:flex;gap:10px}
+button{color:white;border:1px solid #ffffff59;background:#0d18395c;cursor:pointer;width:42px;height:42px;border-radius:50%;font:21px Georgia}
+button:hover{background:#356e90}svg{width:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.55}
+#hud{padding:4vh 4vw;font:21px Georgia;text-shadow:0 1px 6px #051633}
+#notice{position:absolute;top:24%;width:100%;left:0;text-align:center;color:#ffebaf;font-size:28px}
+#end,#share{text-align:center;background:#050c2bbc;padding-top:18vh}
+h2{font-size:min(10vw,76px)}#stars{color:#ffdc91;font-size:42px;margin:22px}
+#share{pointer-events:auto;padding-top:4vh;z-index:5;background:#071431;touch-action:auto}
+img{max-width:94vw;max-height:82vh;user-select:auto;-webkit-touch-callout:default}
+a{color:white}#close{position:absolute;top:2%;right:2%}
+#home{position:fixed;right:3%;bottom:3%;z-index:4;text-decoration:none;font-size:12px;letter-spacing:.14em;border:1px solid #ffffff40;border-radius:999px;padding:7px 14px;background:#0d18394d;text-shadow:0 1px 5px #000}
+#home:hover{background:#356e90}
+@media(max-width:700px){h1{font-size:11vw}header{top:15%}#hud{font-size:16px}small{letter-spacing:.08em}strong{font-size:17px}}
+</style></head><body>
+<div id="veil"></div>
+<section id="intro"><header><span class="gold">✦　星鲸巡游</span><h1>Whale <i>of the</i><br>Aurora</h1></header>
+<footer><strong>Press any key / tap to fly</strong><small>按任意键或轻触启航</small></footer></section>
+<section id="hud" hidden><div id="stats"></div><div id="notice"></div></section>
+<section id="end" hidden><span class="gold">星座点亮</span><h2>Night complete</h2><div id="stars"></div><strong id="result"></strong><footer><strong>Any key / tap for next night</strong><small>按任意键或轻触继续</small></footer></section>
+<nav><button id="mute" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z M16 8q4 4 0 8 M19 5q7 7 0 14"/></svg></button><button id="send" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg></button></nav>
+<a id="home" href="https://collections.byteonchain.com/">✦ Collections · 回合集</a>
+<section id="share" hidden><img id="card" alt="Flight postcard"><p><a id="save" download="aurora.png">Save card · 保存图片</a></p><button id="close">×</button></section>
+<script src="three.js"></script><script src="logic.js"></script><script src="world.js"></script><script src="main.js?v=20261226b"></script></body></html>
